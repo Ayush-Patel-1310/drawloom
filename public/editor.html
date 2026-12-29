@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawloom</title>
+<link rel="icon" href="/img/mark.svg">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="editor">
+<header id="bar">
+  <button id="menu" class="logob" aria-label="Main menu" title="Main menu"><span id="logo"></span></button>
+  <button id="pl" class="ib" aria-label="Show or hide layers" title="Show or hide layers"></button>
+  <nav id="tools" aria-label="Tools"></nav>
+  <div class="fname"><button id="name" title="Rename file"></button><span id="sync" role="status"></span></div>
+  <div id="people"></div>
+  <button id="zoom" class="btn ghost" title="Zoom and view options">100%</button>
+  <button id="playb" class="btn">Play</button>
+  <button id="shareb" class="btn primary">Share</button>
+  <button id="pr" class="ib" aria-label="Show or hide properties" title="Show or hide properties"></button>
+</header>
+<aside id="left" aria-label="Layers and assets"></aside>
+<main id="canvas" tabindex="-1" aria-label="Canvas">
+  <svg id="stage" width="100%" height="100%"><g id="world"></g></svg>
+  <div id="pxgrid"></div>
+  <div id="labels"></div>
+  <svg id="over" width="100%" height="100%"></svg>
+  <canvas id="rulers" hidden></canvas>
+  <div id="pins"></div>
+</main>
+<aside id="right" aria-label="Properties"></aside>
+<div id="load"><img src="/img/mark.svg" alt="" width="44" height="44"><p>Opening your file…</p></div>
+<script type="module" src="/js/editor.js"></script>
+</body>
+</html>

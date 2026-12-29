@@ -1,0 +1,6 @@
+Inter, version 4.001
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The licence is available with a FAQ at https://openfontlicense.org
+The same copyright and licence notice is stored inside each font file.
